@@ -1,0 +1,600 @@
+@charset "utf-8";
+
+/* basic setting */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 全体スタイル */
+body {
+  color: #38384f;
+  background-color: #efeeec;
+  font-family: Arial, "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+}
+
+
+/* ====================
+  header
+==================== */
+
+header {
+  width: 100%;
+  background-color: #efeeec;
+}
+
+/* logo */
+.logo {
+  padding: 8px 3%;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+/* hero */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  aspect-ratio: 10 / 3;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.30),
+      rgba(255, 255, 255, 0.30)),
+    url("images/hero.jpeg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 3%;
+}
+
+/* hero title */
+.hero-title {
+  align-self: flex-start;
+}
+
+.hero-title h1 {
+  font-size: clamp(72px, 9.2vw, 160px);
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: -4px;
+}
+
+.hero-title h1 span {
+  font-size: 0.75em;
+}
+
+/* オレンジの円 */
+.hero-title .hero-circle {
+  display: inline-block;
+  width: 6.8vw;
+  height: 6.8vw;
+  background-color: #e36c4f;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-left: 8px;
+}
+
+/* copy */
+.copy {
+  width: 45%;
+  align-self: flex-end;
+  padding-bottom: 20px;
+}
+
+.copy h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.copy p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* ====================
+  main section
+==================== */
+
+section {
+  width: 100%;
+  padding: 30px 0;
+}
+
+/* section h2 */
+section h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* section label */
+.section-label {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* section title */
+.section-title {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+/* section description */
+.section-description {
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+}
+
+
+/* ====================
+  button
+==================== */
+
+.btn-detail {
+  display: block;
+  width: 200px;
+  height: 50px;
+  margin: 30px auto 0;
+  border: 2px solid #38384f;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #38384f;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* button hover */
+.btn-detail:hover {
+  background-color: #38384f;
+  color: #fff;
+}
+
+
+/* ====================
+  reason cards
+==================== */
+
+.feature {
+  background-color: #efeeec;
+}
+
+.reason-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* 理由カード本体 */
+.card-reason {
+  width: calc(100% - 14.3%);
+  min-height: 120px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  color: #fff;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* 1番目のカード */
+.card-reason:nth-child(1) {
+  margin-left: 0;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.2),
+      rgba(0, 0, 0, 0.2)),
+    url("images/feature01.jpeg");
+}
+
+/* 2番目のカード */
+.card-reason:nth-child(2) {
+  margin-left: 7.15%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.3)),
+    url("images/feature02.jpeg");
+}
+
+/* 3番目のカード */
+.card-reason:nth-child(3) {
+  margin-left: 14.3%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.15)),
+    url("images/feature03.jpeg");
+}
+
+/* number */
+.card-reason-number {
+  font-size: 96px;
+  font-weight: bold;
+  line-height: 1;
+  color: #fff;
+}
+
+/* text */
+.card-reason-text {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.7;
+}
+
+
+/* ====================
+  機能カード
+==================== */
+
+.services {
+  background-color: #38384f;
+  color: #efeeec;
+  padding-bottom: 26px;
+}
+
+.func-cards {
+  width: 85.7%;
+  max-width: 1200px;
+  margin: 0 auto 70px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* 機能カード共通 */
+.card-func {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: #d5d6da;
+  color: #38384f;
+}
+
+/* 大サイズカード */
+.card-func.large {
+  width: calc((100% - 30px) / 2);
+  min-height: 210px;
+  padding: 30px 40px;
+}
+
+/* 小サイズカード */
+.card-func.small {
+  width: calc((100% - 60px) / 3);
+  min-height: 230px;
+  padding: 35px 40px;
+}
+
+/* 04カードの背景色 */
+.card-func:nth-child(4) {
+  background-color: #a7a9bc;
+}
+
+/* number */
+.card-func-icon {
+  font-size: 100px;
+  font-weight: bold;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* 小カード number */
+.card-func.small .card-func-icon {
+  font-size: 84px;
+}
+
+/* text領域 */
+.card-func-text {
+  flex: 1;
+}
+
+/* 機能title */
+.card-func-text h3 {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 2px;
+}
+
+/* 機能説明 */
+.card-func-text p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* サブタイトル */
+.card-func-text .card-func-subtitle {
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+/* 小カードtitle */
+.card-func.small h3 {
+  margin-bottom: 16px;
+}
+
+/* services button */
+.services .btn-detail {
+  width: 208px;
+  color: #e36c4f;
+  border: 2px solid #e36c4f;
+  border-radius: 8px;
+}
+
+.services .btn-detail:hover {
+  background-color: #e36c4f;
+  color: #fff;
+}
+
+
+/* ====================
+  制作実績
+==================== */
+
+.works {
+  background-color: #c2c4cf;
+  padding: 36px 0;
+}
+
+.logo-corp-cards {
+  display: flex;
+  width: 91%;
+  max-width: 1280px;
+  margin: 40px auto 60px;
+  gap: 26px;
+}
+
+/* work card */
+.card-logo {
+  display: block;
+  width: calc((100% - 52px) / 3);
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+
+/* ====================
+  採用カード
+==================== */
+
+.careers {
+  background-color: #d5d6da;
+  padding-bottom: 38px;
+}
+
+.recruit-cards {
+  display: flex;
+  width: 85.7%;
+  max-width: 1200px;
+  margin: 36px auto 40px;
+  gap: 30px;
+}
+
+/* card本体 */
+.card-recruit {
+  width: calc((100% - 60px) / 3);
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* 職種ビジュアル */
+.card-recruit-img {
+  width: 100%;
+  aspect-ratio: 1.9 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #efeeec;
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.card-recruit-img span {
+  font-size: 34px;
+}
+
+/* visual designer */
+.card-recruit-img.visual {
+  background-color: #38384f;
+}
+
+/* UI/UX designer */
+.card-recruit-img.uiux {
+  background-color: #a7a9bc;
+}
+
+/* motion designer */
+.card-recruit-img.motion {
+  background-color: #e36c4f;
+}
+
+/* 採用情報コンテンツ */
+.card-recruit-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* title */
+.card-recruit-title {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.45;
+}
+
+/* 募集詳細 */
+.card-recruit-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 0;
+  font-size: 12px;
+}
+
+/* 項目名 */
+.card-recruit-info dt {
+  width: 5em;
+  font-weight: normal;
+}
+
+/* 項目内容 */
+.card-recruit-info dd {
+  width: calc(100% - 5em);
+  font-weight: bold;
+}
+
+
+/* ====================
+  footer
+==================== */
+
+footer {
+  background-color: #38384f;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+
+/* ====================
+  responsive
+==================== */
+
+@media screen and (max-width: 900px) {
+
+  .hero {
+    min-height: 350px;
+  }
+
+  .hero-title h1 {
+    font-size: 90px;
+  }
+
+  .card-func.large,
+  .card-func.small {
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .card-func-icon,
+  .card-func.small .card-func-icon {
+    font-size: 52px;
+  }
+
+  .card-func-text h3 {
+    font-size: 17px;
+  }
+
+  .card-func-text p {
+    font-size: 14px;
+  }
+
+  .card-recruit-img {
+    font-size: 32px;
+  }
+
+  .card-recruit-img span {
+    font-size: 24px;
+  }
+
+  .card-recruit-title {
+    font-size: 16px;
+  }
+
+}
+
+@media screen and (max-width: 600px) {
+
+  .hero {
+    aspect-ratio: auto;
+    min-height: 420px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 6%;
+  }
+
+  .hero-title h1 {
+    font-size: 80px;
+    letter-spacing: -2px;
+  }
+
+  .hero-title .hero-circle {
+    width: 48px;
+    height: 48px;
+  }
+
+  .copy {
+    width: 100%;
+    padding-bottom: 0;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .section-label {
+    font-size: 14px;
+  }
+
+  .section-description {
+    font-size: 12px;
+  }
+
+  .card-reason {
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .card-reason-number {
+    font-size: 50px;
+  }
+
+  .card-reason-text {
+    font-size: 12px;
+  }
+
+  .func-cards {
+    gap: 16px;
+    margin-bottom: 35px;
+  }
+
+  .card-func.large,
+  .card-func.small {
+    width: 100%;
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .logo-corp-cards,
+  .recruit-cards {
+    width: 85.7%;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .card-logo,
+  .card-recruit {
+    width: 100%;
+  }
+
+  .card-recruit-img {
+    font-size: 48px;
+  }
+
+  .card-recruit-img span {
+    font-size: 34px;
+  }
+
+}

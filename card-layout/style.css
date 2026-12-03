@@ -1,0 +1,344 @@
+@charset "utf-8";
+
+/* basic setting */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 全体スタイル */
+body {
+  color: #222;
+  background-color: #fff;
+}
+
+/* header */
+header {
+  background-color: #f2f2f2;
+  padding: 0 0 60px;
+  text-align: center;
+  width: 100%;
+}
+
+/* logo */
+.logo {
+  background-color: #fff;
+  padding: 20px 0;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+/* copy */
+.copy {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* copy h1 */
+.copy h1 {
+  font-size: 36px;
+  color: #000;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+/* copy p */
+.copy p {
+  font-size: 16px;
+  color: #000;
+  line-height: 1.75;
+  margin-bottom: 5px;
+}
+
+/* ====================
+  main section
+==================== */
+
+section {
+  max-width: 1200px;
+  margin: 150px auto;
+}
+
+/* section h2 */
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* section label */
+.section-label {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* section title */
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* ====================
+  button
+==================== */
+.btn-detail {
+  border: 2px solid #1571da;
+  background-color: #fff;
+  color: #1571da;
+  display: block;
+  width: 180px;
+  height: 50px;
+  margin: 40px auto 0;
+  padding: 0 40px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer; /* カーソル変更 */
+  align-items: center; 
+  justify-content: center;
+}
+
+/* button hover */
+.btn-detail:hover {
+  background-color: #f0f7ff;
+}
+
+/* ====================
+  reason cards
+==================== */
+.reason-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+/* 理由カード本体 */
+.card-reason {
+  background: url("https://placehold.jp/9197ee/ffffff/400x300.png?text=bg-img") center top / cover no-repeat;
+  width: 380px;
+  min-height: 280px;
+  padding: 20px 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column; /* 縦並び */
+  gap: 54px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* number */
+.card-reason-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: #999;
+}
+
+/* label */
+.card-reason-label {
+  font-size: 12px;
+  color: #999;
+}
+
+/* text */
+.card-reason-text {
+  font-size: 18px;
+  color: #000;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+/* ====================
+  機能カード
+==================== */
+
+.func-cards {
+  display: flex;       /* 横並び */
+  flex-wrap: wrap;     /* 折り返し */
+  gap: 50px 30px;      /* 行・列間隔 */
+  margin-bottom: 40px; /* 下余白 */
+}
+
+/* 機能カード共通 */
+.card-func {
+  background: #f2f2f2; /* 背景色 */
+  display: flex;       /* 横並び */
+  gap: 30px;           /* 要素間隔 */
+  align-items: center; /* 縦中央 */
+}
+
+/* 機能title */
+.card-func-text h3 {
+  font-size: 20px;    /* 文字サイズ */
+  color: #1571da;     /* 強調色 */
+  font-weight: bold;  /* 太字 */
+  margin-bottom: 18px;/* 下余白 */
+}
+
+/* 機能説明 */
+.card-func-text p {
+  font-size: 16px;  /* 文字サイズ */
+  color: #000;      /* 文字色 */
+  line-height: 1.75;/* 行間 */
+}
+
+/* 大サイズカード */
+.card-func.large {
+  width: 565px; 
+  padding: 30px 40px;
+}
+
+/* 小サイズカード */
+.card-func.small {
+  width: 366px; 
+  padding: 40px;
+}
+
+/* ====================
+  icon
+==================== */
+
+/* icon */
+.card-func-icon {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+/* 小カードicon */
+.card-func.small .card-func-icon {
+width: 100px; /* 横幅 */
+height: 100px;/* 高さ */
+}
+/* text領域 */
+.card-func-text {
+flex: 1; /* 残り幅を使用 */
+}
+
+/* ====================
+  企業logo
+==================== */
+
+.logo-corp-cards {
+  border: 2px solid #f2f2f2;
+  padding: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 0;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+/* logo card */
+.card-logo {
+  width: 156px;
+  height: 60px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+/* ====================
+  採用カード
+==================== */
+.recruit-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+/* card本体 */
+.card-recruit {
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* pics */
+.card-recruit-img {
+  height: 200px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+/* 採用情報コンテンツ */
+.card-recruit-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* title */
+.card-recruit-title {
+  font-size: 20px;
+  color: #1571da;
+  font-weight: bold;
+  line-height: 1.4;
+  height: 62px;
+  display: flex;
+  align-items: center;
+}
+
+/* 会社名 */
+.card-recruit-company {
+  font-size: 16px;
+  color: #222;
+  font-weight: bold;
+  height: 28px;
+  display: flex;
+  align-items: center;
+}
+
+/* 募集詳細 */
+.card-recruit-info {
+  display: flex;
+  flex-wrap: wrap; /* 折り返し */
+  gap: 10px 0;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* 項目名 */
+.card-recruit-info dt {
+  width: 6em;
+  font-weight: normal;
+  color: #333;
+}
+
+/* 項目内容 */
+.card-recruit-info dd {
+  width: calc(100% - 6em); /* 残り幅 */
+  font-weight: bold;
+  color: #000;
+}
+
+/* ====================
+  footer
+==================== */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+}
